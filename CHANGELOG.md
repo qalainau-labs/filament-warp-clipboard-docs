@@ -4,6 +4,18 @@ All notable changes to `qalainau/filament-warp-clipboard` are documented here.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-05
+
+### Added
+
+- Optional `sharedSnippets()` setting for read-only, application-managed team snippets in the paste picker and manager, with search, snippet variables and number shortcuts; disabled by default.
+- Optional `snippetVariables()` setting to expand built-in and application placeholders in kept text when pasting or copying again, with a configurable caret position; disabled by default.
+- Optional `sequentialPaste()` setting to paste a snapshot of recent copies across fields in oldest or newest order, with a progress bar and Stop button; disabled by default.
+- Optional `numberShortcuts()` setting to paste or copy the first nine recent and kept items with number keys while search is empty; disabled by default.
+- Optional `expireAfter(?int $minutes)` setting to remove expired recent copies from the list and browser storage while preserving kept text; disabled by default.
+- `php artisan warp:doctor` checks the installed Warp plugins in one go without changing anything: versions, the Filament and Livewire minimums, assets that were not published with `php artisan filament:assets`, migrations that have not run, saved rows without a tenant, and the queue. `php artisan about` shows a short "Warp" section. With several Warp plugins installed there is still one command and one section.
+- Focus rings and selected states stay visible with Windows high contrast (forced colors) and the increase contrast setting: they are drawn with lines instead of colors and shadows only. Nothing changes for other users.
+
 ## [1.1.0] - 2026-12-01
 
 ### Added
